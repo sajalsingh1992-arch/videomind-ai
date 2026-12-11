@@ -1,0 +1,11 @@
+
+streamlit
+youtube-transcript-api
+sentence-transformers
+langchain
+langchain-community
+langchain-text-splitters
+faiss-cpu
+ollama
+torch
+google-genai
