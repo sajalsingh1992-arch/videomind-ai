@@ -9,3 +9,4 @@ faiss-cpu
 ollama
 torch
 google-genai
+langchain-huggingface
